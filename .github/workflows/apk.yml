@@ -14,6 +14,12 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
+      # keep one signing key so updates install over the old app
+      - uses: actions/cache@v4
+        with: { path: ~/.android/debug.keystore, key: odak-debug-key-v1 }
+      - run: |
+          mkdir -p ~/.android
+          test -f ~/.android/debug.keystore || keytool -genkeypair -keystore ~/.android/debug.keystore -storepass android -keypass android -alias androiddebugkey -dname "CN=Android Debug" -keyalg RSA -keysize 2048 -validity 10000
       - run: gradle assembleDebug --no-daemon
       - run: |
           cp app/build/outputs/apk/debug/app-debug.apk odak.apk
