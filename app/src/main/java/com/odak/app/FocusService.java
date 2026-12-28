@@ -40,11 +40,11 @@ public class FocusService extends Service {
         overlay = new LinearLayout(this);
         overlay.setOrientation(LinearLayout.VERTICAL);
         overlay.setGravity(Gravity.CENTER);
-        overlay.setBackgroundColor(Color.rgb(241, 235, 224));
+        overlay.setBackgroundColor(Color.rgb(20, 0, 30));
         TextView text = new TextView(this);
         text.setText("Ders çalışma zamanı");
         text.setTextSize(26);
-        text.setTextColor(Color.BLACK);
+        text.setTextColor(Color.WHITE);
         text.setTypeface(Typeface.DEFAULT_BOLD);
         text.setPadding(40, 40, 40, 60);
         overlay.addView(text);

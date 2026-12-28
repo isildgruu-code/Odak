@@ -1,8 +1,8 @@
 <resources>
-    <style name="Odak" parent="android:Theme.Material.Light.NoActionBar">
+    <style name="Odak" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@drawable/bg</item>
-        <item name="android:textColorPrimary">#000000</item>
-        <item name="android:statusBarColor">#F1EBE0</item>
-        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#240033</item>
+        <item name="android:navigationBarColor">#1A0026</item>
     </style>
 </resources>
